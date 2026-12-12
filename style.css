@@ -286,3 +286,10 @@ body:has(.sticky-cta){padding-bottom:76px}
 .commission-final .num{white-space:nowrap}
 
 .cat-heading{grid-column:1/-1;text-align:center;margin:30px 10px 8px;font-size:22px;color:var(--ink)}
+
+/* ===== Dr Belasma order form (Karim #5, 12 Dec 2026) ===== */
+.order-card{background:#ffffff}
+#order-form button.order-submit,#order-form button[type="submit"]{background:#ff7a00;color:#fff;font-size:19px;font-weight:900;padding:15px 22px;border-radius:14px;width:100%;border:2px solid #ff7a00}
+#order-form button.order-submit:hover,#order-form button[type="submit"]:hover{background:#ea580c;border-color:#ea580c}
+#order-form select:disabled{background:#f3f4f6;color:#9ca3af}
+.order-actions .order-submit{flex:1 1 200px}

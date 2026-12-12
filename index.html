@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://kban6780-jpg.github.io/sawa9ly-dz-landing-new/">
 <meta property="og:image" content="https://kban6780-jpg.github.io/sawa9ly-dz-landing-new/photos/sawa-6715.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="style.css?v=12">
+<link rel="stylesheet" href="style.css?v=13">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛍️</text></svg>">
 <script type="application/ld+json">
 {
@@ -912,7 +912,7 @@
       <div class="qty" aria-label="الكمية"><button class="qty-btn" id="order-qty-minus" type="button" data-qty="-1" aria-label="نقص">−</button><span class="qty-val" id="order-qty-val">1</span><button class="qty-btn" id="order-qty-plus" type="button" data-qty="1" aria-label="زيد">+</button></div>
       <p class="qty-label">اختار قداه من هاذ المنتوج (1، 2، 3…)</p>
     </div>
-    <h2 id="order-title">املأ بياناتك أدناه للطلب</h2>
+    <h2 id="order-title">استمارة الطلب</h2>
     <form id="order-form" novalidate>
       <label>
         الاسم الكامل
@@ -935,10 +935,10 @@
       </label>
       <label>
         البلدية
-        <input id="order-commune" type="text" required minlength="2" placeholder="مثال: باتنة">
+        <select id="order-commune" required disabled><option value="">اختر الولاية أولاً…</option></select>
       </label>
       <div class="order-actions">
-        <button class="btn btn-primary" type="submit">تأكيد الطلب</button>
+        <button class="btn btn-primary order-submit" type="submit">اطلب الآن</button>
         <button id="order-cancel" class="btn btn-ghost" type="button">إغلاق</button>
       </div>
       <p id="order-error" class="order-error" role="alert" hidden></p>
@@ -956,6 +956,6 @@
 </section>
 
 <script src="supabase-config.js?v=2"></script>
-<script src="app.js?v=27"></script>
+<script src="app.js?v=28"></script>
 </body>
 </html>
