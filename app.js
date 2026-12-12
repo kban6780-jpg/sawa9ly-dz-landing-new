@@ -285,7 +285,7 @@
     // in-page order form directly (product preselected on this page only) —
     // never the Sawa9ly app, no deep link, no referral app behavior.
     // The order is saved to Supabase public.orders exactly as before
-    // (total after commission +500 light / +1000 heavy, unchanged).
+    // (total after commission +500 DZD fixed, always visible on the card).
     // La Casa keeps its plain direct link and is not intercepted here.
     if (store !== 'sawa9ly') return;
     link.addEventListener('click', function (event) {
@@ -518,10 +518,10 @@
   function priceHTML(n) {
     return '<span class="num" dir="ltr">' + fmtNum(n) + '</span> دج';
   }
-  // Commission is part of the customer's total: light +500 / big +1000 DZD.
-  // Card carries data-size="light|big"; data-product-price is the BEFORE price.
+  // Commission is part of the customer's total: +500 DZD fixed on every product on this page.
+  // data-product-price is the BEFORE price; the +500 is always shown on the card.
   function commissionFor(card) {
-    return (card && card.dataset && card.dataset.size === 'big') ? 1000 : 500;
+    return 500;
   }
   function finalPriceNum(card, beforeNum) {
     return (beforeNum || 0) + commissionFor(card);
